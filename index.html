@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Magazine</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="bg-dark text-white text-center py-4">
+    <h1 class="fw-bold">The Digital Times</h1>
+    <p class="lead">Your source for Lifestyle, Tech & Travel</p>
+  </header>
+
+  <!-- Category Tabs -->
+  <nav class="container mt-3">
+    <ul class="nav nav-tabs justify-content-center" id="categoryTabs">
+      <li class="nav-item">
+        <a class="nav-link active" data-category="all" href="#">All</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-category="lifestyle" href="#">Lifestyle</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-category="tech" href="#">Tech</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-category="travel" href="#">Travel</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Featured Article -->
+  <section class="container my-4">
+    <div class="card bg-dark text-white">
+      <img src="https://picsum.photos/1200/400" class="card-img" alt="Featured">
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h2 class="card-title display-6">Featured Story: Exploring the Future of Tech</h2>
+        <p class="card-text">An inside look into how technology is shaping tomorrow.</p>
+        <a href="#featuredArticle" class="btn btn-warning">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles Grid -->
+  <main class="container">
+    <div class="row g-4" id="articles">
+
+      <!-- Lifestyle Article -->
+      <div class="col-md-4 article-card" data-category="lifestyle">
+        <div class="card h-100">
+          <img src="https://picsum.photos/400/250?1" class="card-img-top" alt="Lifestyle">
+          <div class="card-body">
+            <h5 class="card-title">Healthy Living Hacks</h5>
+            <p class="card-text">Discover practical lifestyle changes to boost your daily routine.</p>
+            <a href="#healthyArticle" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Article -->
+      <div class="col-md-4 article-card" data-category="tech">
+        <div class="card h-100">
+          <img src="https://picsum.photos/400/250?2" class="card-img-top" alt="Tech">
+          <div class="card-body">
+            <h5 class="card-title">AI in Everyday Life</h5>
+            <p class="card-text">From smart homes to self-driving cars, AI is everywhere.</p>
+            <a href="#aiArticle" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Travel Article -->
+      <div class="col-md-4 article-card" data-category="travel">
+        <div class="card h-100">
+          <img src="https://picsum.photos/400/250?3" class="card-img-top" alt="Travel">
+          <div class="card-body">
+            <h5 class="card-title">Top 10 Hidden Beaches</h5>
+            <p class="card-text">Pack your bags and explore the world’s secret paradises.</p>
+            <a href="#beachesArticle" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Article Details Sections -->
+    <div class="mt-5">
+      <!-- Healthy Living Article -->
+      <section id="healthyArticle" class="article-detail my-4">
+        <h2>Healthy Living Hacks</h2>
+        <p>Healthy living doesn’t have to be complicated. Small changes in your daily routine, like staying hydrated, incorporating short exercise sessions, prioritizing sleep, and mindful eating, can dramatically improve your physical and mental well-being. Learn how to create habits that stick and boost your energy, mood, and overall health.</p>
+      </section>
+
+      <!-- AI Article -->
+      <section id="aiArticle" class="article-detail my-4">
+        <h2>AI in Everyday Life</h2>
+        <p>Artificial intelligence is no longer just a futuristic concept—it’s part of our everyday lives. From smart assistants like Siri and Alexa to personalized recommendations on streaming platforms, AI makes tasks easier and faster. This article explores practical AI applications in healthcare, transportation, home automation, and entertainment, showing how technology can simplify and enhance daily living.</p>
+      </section>
+
+      <!-- Travel Article -->
+      <section id="beachesArticle" class="article-detail my-4">
+        <h2>Top 10 Hidden Beaches</h2>
+        <p>Looking for the ultimate escape from crowded tourist spots? Discover ten hidden beaches around the world where pristine sands meet crystal-clear waters. From secluded coves in Greece to untouched shores in Southeast Asia, these destinations offer serenity, adventure, and breathtaking natural beauty. Tips on how to reach these secret spots and what to pack will ensure your getaway is unforgettable.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <p>&copy; 2025 The Digital Times | All rights reserved</p>
+  </footer>
+
+  <!-- Bootstrap JS + jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
